@@ -1,0 +1,55 @@
+ /* Paleta de colores personalizada */
+ :root {
+    --color-primary: #232A5B;
+    --color-secondary: #571b8f;
+}
+
+body {
+    /* Fondo degradado */
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+/* Header estilo "Glassmorphism" */
+.custom-header {
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem 0;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* Tarjeta */
+.card {
+    background-color: white;
+    color: #333;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Botón personalizado */
+.btn-custom {
+    background-color: var(--color-secondary);
+    color: white;
+    border: none;
+    border-radius: 13px;
+    transition: all 0.3s ease;
+    padding: 5px 0 5px 0
+}
+
+.btn-custom:hover {
+    background-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: white;
+}
